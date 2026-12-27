@@ -52,10 +52,10 @@ The Power BI dashboard presents:
 - Clothing generated the highest revenue.
 - Approximately 80% of customers were classified as Loyal.
 
-## 7. Project Files
+ ## 7. Project Files
 
 - [customer_shopping_behavior.csv](./customer_shopping_behavior.csv) – Dataset
-- [shopping.ipynb](./shopping.ipynb) – Python analysis and EDA
+- [Customer_Shopping_Behavior_Analysis.ipynb](./Customer_Shopping_Behavior_Analysis.ipynb) – Python analysis and EDA
 - [customer_behavior_sql_queries.sql](./customer_behavior_sql_queries.sql) – SQL queries
 - [customer_behavior_dashboard.pbix](./customer_behavior_dashboard.pbix) – Power BI dashboard
 - [Business Problem Document.pdf](./Business%20Problem%20Document.pdf) – Business problem statement
