@@ -53,7 +53,6 @@ The Power BI dashboard presents:
 - Approximately 80% of customers were classified as Loyal.
 
 ## 7. Project Files
-## 7. Project Files
 
 - [customer_shopping_behavior.csv](./customer_shopping_behavior.csv) – Dataset
 - [shopping.ipynb](./shopping.ipynb) – Python analysis and EDA
