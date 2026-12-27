@@ -39,7 +39,7 @@ The Power BI dashboard presents:
 
 **Dashboard Preview**
 
-![Power BI Dashboard](./Dashboard_Screenshot.png)
+![Power BI Dashboard](./Dashboard_Screenshot.png.png)
 
 [Download Power BI Dashboard](./customer_behavior_dashboard.pbix)
 
