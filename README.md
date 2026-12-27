@@ -39,7 +39,9 @@ The Power BI dashboard presents:
 
 **Dashboard Preview**
 
-Add your dashboard screenshot here.
+![Power BI Dashboard](./Dashboard_Screenshot.png)
+
+[Download Power BI Dashboard](./customer_behavior_dashboard.pbix)
 
 ## 6. Key Results
 
@@ -69,13 +71,10 @@ Add your dashboard screenshot here.
 5. Run the SQL queries in pgAdmin.
 6. Open the `.pbix` file using Power BI Desktop.
 
-## 9. Project Presentation
-
-**Gamma Presentation:** [Add your Gamma presentation link here]
 
 ## 10. Author
 
-**Your Name**
+**Isha Wandale**
 Aspiring Data Analyst
 
 **Skills:** Python | SQL | PostgreSQL | Power BI | Data Analytics
